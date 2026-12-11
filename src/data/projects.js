@@ -105,18 +105,23 @@ export const projects = [
     year: "",
     role: "",
     summary: "A venue website and booking hub for two covered pickleball courts.",
-    description: "Martila's brings court schedules, rates, and booking lookup into one website. Players can browse availability for MARTA and NILA, and venue staff have a workspace for schedules and payment reviews.",
+    description: "Players can check upcoming time slots for MARTA and NILA, compare rates, and look up bookings. A built-in court assistant answers venue questions in English, Tagalog, or Taglish, and staff have a workspace for schedules and payment reviews.",
     highlights: [],
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-    image: "/projects/martilas-20261211-thumb.webp",
+    image: "/projects/martilas-10fcefb-thumb.webp",
     gallery: [
       {
-        path: "/projects/martilas-20261211-overview.webp",
-        alt: "Martila's homepage with booking links and photos of the MARTA and NILA courts",
+        path: "/projects/martilas-10fcefb-overview.webp",
+        alt: "Martila's homepage with the illuminated MARTA court and shortcuts for booking, rates, and visits",
         caption: "Venue homepage",
       },
       {
-        path: "/projects/martilas-20261211-mobile.webp",
+        path: "/projects/martilas-10fcefb-booking.webp",
+        alt: "Martila's booking hub with a date selector and time slots for MARTA and NILA",
+        caption: "Court schedule and availability",
+      },
+      {
+        path: "/projects/martilas-10fcefb-mobile.webp",
         alt: "Martila's homepage and booking navigation on a phone",
         caption: "Mobile homepage",
       },
