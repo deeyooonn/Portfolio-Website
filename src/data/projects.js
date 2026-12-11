@@ -100,6 +100,32 @@ export const projects = [
     repoUrl: "https://github.com/deeyooonn/Margal-Sport-Center-Website",
   },
   {
+    id: "martilas-by-margal",
+    title: "Martila's Pickleball Court by Margal",
+    year: "",
+    role: "",
+    summary: "A venue website and booking hub for two covered pickleball courts.",
+    description: "Martila's brings court schedules, rates, and booking lookup into one website. Players can browse availability for MARTA and NILA, and venue staff have a workspace for schedules and payment reviews.",
+    highlights: [],
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    image: "/projects/martilas-20261211-thumb.webp",
+    gallery: [
+      {
+        path: "/projects/martilas-20261211-overview.webp",
+        alt: "Martila's homepage with booking links and photos of the MARTA and NILA courts",
+        caption: "Venue homepage",
+      },
+      {
+        path: "/projects/martilas-20261211-mobile.webp",
+        alt: "Martila's homepage and booking navigation on a phone",
+        caption: "Mobile homepage",
+      },
+    ],
+    demoNote: "Booking workflow preview with sample data.",
+    liveUrl: demoUrl(import.meta.env.VITE_DEMO_MARTILAS_URL ?? 'https://martillas.vercel.app'),
+    repoUrl: "https://github.com/deeyooonn/Martilla-s-By-Margal",
+  },
+  {
     id: "albion-enchantment-calculator",
     title: "Albion Online Enchantment Calculator",
     year: "",
@@ -145,21 +171,21 @@ export const projects = [
     title: "LeadHunter",
     year: "",
     role: "",
-    summary: "An automated tool that finds small businesses and checks for websites and contact details.",
-    description: "LeadHunter discovers local businesses through OpenStreetMap, checks their websites for contact details, and lets users filter locations across the Philippines and export results to CSV.",
+    summary: "A workspace for finding local businesses, checking their websites, and organizing outreach.",
+    description: "LeadHunter discovers businesses through OpenStreetMap by location and business type. Users can check websites for contact details, filter and export results to CSV, and work with selected leads in the Outreach tab.",
     highlights: [],
     tags: ["Next.js", "TypeScript", "Supabase"],
-    image: "/projects/client-scrapper-live-20261101-actual-thumb.webp",
+    image: "/projects/leadhunter-20261211-thumb.webp",
     gallery: [
       {
-        "path": "/projects/client-scrapper-live-20261101-actual-overview.webp",
-        "alt": "Original LeadHunter application with province, city and business-category search controls",
-        "caption": "LeadHunter - live discovery workspace"
+        path: "/projects/leadhunter-20261211-overview.webp",
+        alt: "LeadHunter Discovery workspace with location and business-type filters, result totals, and an Outreach tab",
+        caption: "Discovery workspace",
       },
       {
-        "path": "/projects/client-scrapper-live-20261101-actual-mobile.webp",
-        "alt": "Current client-scrapper application on a phone-sized screen",
-        "caption": "Original application - mobile layout"
+        path: "/projects/leadhunter-20261211-mobile.webp",
+        alt: "LeadHunter Discovery workspace and location search controls on a phone",
+        caption: "Mobile Discovery workspace",
       }
     ],
     liveUrl: demoUrl(import.meta.env.VITE_DEMO_LEADHUNTER_URL ?? 'https://leadhunter-snowy.vercel.app'),
